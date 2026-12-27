@@ -1,7 +1,0 @@
-<resources>
-    <string name="app_name">JACK</string>
-    <string name="accessibility_service_label">JACK Phone Control Engine</string>
-    <string name="accessibility_service_description">Allows JACK to read accessible screen elements and perform approved taps, typing, scrolling, and navigation when you start a task. JACK blocks sensitive banking, password, and CAPTCHA screens and never stores credentials in memory.</string>
-    <string name="notification_channel_tasks">JACK Task Execution</string>
-    <string name="notification_channel_approvals">JACK Approval Requests</string>
-</resources>
